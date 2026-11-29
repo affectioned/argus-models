@@ -10,7 +10,7 @@ This repo is **public on purpose**: the main app repo stays private, but the in-
 
 | Game | File | Classes | Size | Source |
 |---|---|---|---|---|
-| General (Person Test) | `general-person-yolov8n.pt` | person, car, bus, truck | 6 MB | Ultralytics COCO-pretrained YOLOv8n — for pipeline testing with any video/webcam |
+| General (Person Test) | `general-person-yolov8n.pt` | person, car, bus, truck | 6 MB | Ultralytics COCO-pretrained YOLOv8n - for pipeline testing with any video/webcam |
 | Counter-Strike 2 | `cs2-yolov8n.pt` | ct, cthead, t, thead | 6 MB | keremberke/yolov8n-csgo-player-detection (HF) |
 | Valorant | `valorant-yolov8s.pt` | enemy, teammate, dropped spike, planted spike | 21 MB | keremberke/yolov8s-valorant-detection (HF) |
 | Fortnite | `fortnite-yolov5m.onnx` | player | 80 MB | Jordancolome/fortnite-yolov5 (HF) |
@@ -28,7 +28,7 @@ This repo is **public on purpose**: the main app repo stays private, but the in-
 
 Alternate weights also present in-repo: `overwatch2-yolov8n.pt` (CodeTricycle/overwatch-yolo), `warzone-yolov8n.onnx` (Aimmy by Ruje).
 
-Thanks to the original model authors — weights used as-is, attribution retained above.
+Thanks to the original model authors - weights used as-is, attribution retained above.
 
 ## Adding a game
 
@@ -38,5 +38,5 @@ Thanks to the original model authors — weights used as-is, attribution retaine
    { "game": "My Game", "name": "mygame-yolo11n.onnx", "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/mygame-yolo11n.onnx",
      "format": "onnx", "size": 12345678, "classes": ["player", "head"] }
    ```
-3. Users get the new game on next catalog sync — no app update required.
+3. Users get the new game on next catalog sync - no app update required.
 
