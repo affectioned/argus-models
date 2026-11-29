@@ -1,11 +1,25 @@
 {
-  "version": 2,
-  "source": "affectioned/eventuri-models",
+  "version": 3,
+  "source": "affectioned/argus-models",
   "models": [
+    {
+      "game": "General (Person Test)",
+      "name": "general-person-yolov8n.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/general-person-yolov8n.pt",
+      "format": "pt",
+      "size": 6549796,
+      "classes": [
+        "person",
+        "car",
+        "bus",
+        "truck"
+      ],
+      "note": "Official Ultralytics COCO-pretrained YOLOv8n. Use to verify the pipeline against any video/webcam feed - class 0 = person."
+    },
     {
       "game": "Counter-Strike 2",
       "name": "cs2-yolov8n.pt",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/cs2-yolov8n.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/cs2-yolov8n.pt",
       "format": "pt",
       "size": 6230456,
       "classes": [
@@ -14,12 +28,12 @@
         "t",
         "thead"
       ],
-      "note": "CS:GO/CS2 players & heads (ct/t teams)"
+      "note": "CS2/CSGO players & heads (ct/t teams)"
     },
     {
       "game": "Valorant",
       "name": "valorant-yolov8s.pt",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/valorant-yolov8s.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/valorant-yolov8s.pt",
       "format": "pt",
       "size": 22500600,
       "classes": [
@@ -33,46 +47,136 @@
     {
       "game": "Fortnite",
       "name": "fortnite-yolov5m.onnx",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/fortnite-yolov5m.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/fortnite-yolov5m.onnx",
       "format": "onnx",
       "size": 83540296,
       "classes": [
         "player"
       ],
-      "note": "Fortnite players (single-class)"
+      "note": "Fortnite players (single class)"
     },
     {
       "game": "Apex Legends",
-      "name": "apex-yolov5s.pt",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/apex-yolov5s.pt",
-      "format": "pt",
-      "size": 14454389,
+      "name": "apex-20k.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/apex-20k.onnx",
+      "format": "onnx",
+      "size": 12224708,
       "classes": [
-        "person"
+        "Enemy"
       ],
-      "note": "Apex players (single-class)"
+      "note": "Apex enemies (20k-image dataset)"
     },
     {
       "game": "Rainbow Six Siege",
-      "name": "r6-red.onnx",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/r6-red.onnx",
+      "name": "r6-v2.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/r6-v2.onnx",
       "format": "onnx",
-      "size": 22310355,
+      "size": 12238123,
       "classes": [
-        "person"
+        "Enemy"
       ],
-      "note": "R6 enemy highlights (single-class)"
+      "note": "R6 enemies"
     },
     {
       "game": "Marvel Rivals",
       "name": "marvelrivals-hero.pt",
-      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/marvelrivals-hero.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/marvelrivals-hero.pt",
       "format": "pt",
       "size": 87683187,
       "classes": [
         "hero"
       ],
       "note": "Marvel Rivals heroes (per-character classes)"
+    },
+    {
+      "game": "Overwatch 2",
+      "name": "overwatch2-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/overwatch2-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238224,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "Overwatch 2 enemies"
+    },
+    {
+      "game": "Rust",
+      "name": "rust-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/rust-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238108,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "Rust enemies (5k dataset)"
+    },
+    {
+      "game": "The Finals",
+      "name": "thefinals-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/thefinals-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238108,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "The Finals enemies (12k dataset)"
+    },
+    {
+      "game": "Call of Duty: Warzone",
+      "name": "warzone-enemy-head.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/warzone-enemy-head.pt",
+      "format": "pt",
+      "size": 14382305,
+      "classes": [
+        "enemy",
+        "head"
+      ],
+      "note": "Warzone enemies with head class"
+    },
+    {
+      "game": "Delta Force",
+      "name": "deltaforce-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/deltaforce-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12266434,
+      "classes": [
+        "body",
+        "head"
+      ],
+      "note": "Delta Force body + head"
+    },
+    {
+      "game": "Battlefield 4",
+      "name": "bf4-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/bf4-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238108,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "Battlefield 4 soldiers"
+    },
+    {
+      "game": "BattleBit Remastered",
+      "name": "battlebit-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/battlebit-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238123,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "BattleBit enemies"
+    },
+    {
+      "game": "Blood Strike",
+      "name": "bloodstrike-yolov8n.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/argus-models/main/bloodstrike-yolov8n.onnx",
+      "format": "onnx",
+      "size": 12238123,
+      "classes": [
+        "Enemy"
+      ],
+      "note": "Blood Strike enemies"
     }
   ]
 }
