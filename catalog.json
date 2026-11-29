@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "source": "affectioned/eventuri-models",
+  "models": [
+    {
+      "game": "Counter-Strike 2",
+      "name": "cs2-yolov8n.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/cs2-yolov8n.pt",
+      "format": "pt",
+      "size": 6230456,
+      "classes": [
+        "ct",
+        "cthead",
+        "t",
+        "thead"
+      ],
+      "note": "CS:GO/CS2 players & heads (ct/t teams)"
+    },
+    {
+      "game": "Valorant",
+      "name": "valorant-yolov8s.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/valorant-yolov8s.pt",
+      "format": "pt",
+      "size": 22500600,
+      "classes": [
+        "enemy",
+        "teammate",
+        "dropped spike",
+        "planted spike"
+      ],
+      "note": "Valorant enemies/teammates + spike"
+    },
+    {
+      "game": "Fortnite",
+      "name": "fortnite-yolov5m.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/fortnite-yolov5m.onnx",
+      "format": "onnx",
+      "size": 83540296,
+      "classes": [
+        "player"
+      ],
+      "note": "Fortnite players (single-class)"
+    },
+    {
+      "game": "Apex Legends",
+      "name": "apex-yolov5s.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/apex-yolov5s.pt",
+      "format": "pt",
+      "size": 14454389,
+      "classes": [
+        "person"
+      ],
+      "note": "Apex players (single-class)"
+    },
+    {
+      "game": "Rainbow Six Siege",
+      "name": "r6-red.onnx",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/r6-red.onnx",
+      "format": "onnx",
+      "size": 22310355,
+      "classes": [
+        "person"
+      ],
+      "note": "R6 enemy highlights (single-class)"
+    },
+    {
+      "game": "Marvel Rivals",
+      "name": "marvelrivals-hero.pt",
+      "url": "https://raw.githubusercontent.com/affectioned/eventuri-models/main/marvelrivals-hero.pt",
+      "format": "pt",
+      "size": 87683187,
+      "classes": [
+        "hero"
+      ],
+      "note": "Marvel Rivals heroes (per-character classes)"
+    }
+  ]
+}
